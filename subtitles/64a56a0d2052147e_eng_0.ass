@@ -1,0 +1,311 @@
+[Script Info]
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 764
+PlayResY: 576
+Timer: 100.0
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,sans-serif,38,&H00FFFFFF,&H00FFFFFF,&H000F0F0F,&H000F0F0F,0,0,0,0,100,100,0,0.00,1,1.27,1.06,2,20,20,20,0
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:45.68,0:00:46.80,Default,,0,0,0,,Faster, Numbuh 5!
+Dialogue: 0,0:00:46.88,0:00:47.96,Default,,0,0,0,,Faster!
+Dialogue: 0,0:00:48.04,0:00:49.48,Default,,0,0,0,,Would you stop?!
+Dialogue: 0,0:00:49.60,0:00:51.24,Default,,0,0,0,,No time! Got to keep moving!
+Dialogue: 0,0:00:51.32,0:00:52.36,Default,,0,0,0,,Would you relax?
+Dialogue: 0,0:00:52.44,0:00:54.64,Default,,0,0,0,,We are not gonna\Nmiss lunch if we walk.
+Dialogue: 0,0:00:54.88,0:00:56.80,Default,,0,0,0,,But it's chocolate-pudding day!
+Dialogue: 0,0:00:56.88,0:00:59.04,Default,,0,0,0,,Quick... we'll cut through\Nthe first-grade hallway.
+Dialogue: 0,0:00:59.12,0:01:00.04,Default,,0,0,0,,Come on!
+Dialogue: 0,0:01:00.44,0:01:02.56,Default,,0,0,0,,The cafeteria's right\Non the other side.
+Dialogue: 0,0:01:03.84,0:01:05.04,Default,,0,0,0,,Now what?
+Dialogue: 0,0:01:05.12,0:01:08.20,Default,,0,0,0,,I thought you\Nwere in such a hurr...
+Dialogue: 0,0:01:15.28,0:01:18.40,Default,,0,0,0,,Man, those school\Nbudget cuts are murder.
+Dialogue: 0,0:01:18.88,0:01:19.84,Default,,0,0,0,,That's not it.
+Dialogue: 0,0:01:20.40,0:01:22.08,Default,,0,0,0,,Something's wrong here.
+Dialogue: 0,0:01:26.16,0:01:27.68,Default,,0,0,0,,Oh, please, help us.
+Dialogue: 0,0:01:28.44,0:01:29.56,Default,,0,0,0,,Please!
+Dialogue: 0,0:01:30.04,0:01:32.00,Default,,0,0,0,,Maybe we should\Njust go the long way.
+Dialogue: 0,0:01:32.12,0:01:33.92,Default,,0,0,0,,You have come at last!
+Dialogue: 0,0:01:34.24,0:01:35.08,Default,,0,0,0,,Enter, my friends.
+Dialogue: 0,0:01:35.16,0:01:36.64,Default,,0,0,0,,Please, enter.
+Dialogue: 0,0:01:38.08,0:01:39.08,Default,,0,0,0,,Come, come!
+Dialogue: 0,0:01:39.16,0:01:41.60,Default,,0,0,0,,We knew you would come\Nto save the first grade.
+Dialogue: 0,0:01:41.80,0:01:45.56,Default,,0,0,0,,So was it written only this\Nmorning in arts and crafts.
+Dialogue: 0,0:01:46.68,0:01:47.72,Default,,0,0,0,,Right.
+Dialogue: 0,0:01:48.56,0:01:50.60,Default,,0,0,0,,Uh, what happened here?
+Dialogue: 0,0:01:51.08,0:01:53.20,Default,,0,0,0,,He came this morning and took
+Dialogue: 0,0:01:53.28,0:01:54.96,Default,,0,0,0,,that which is most precious to us.
+Dialogue: 0,0:01:55.32,0:01:58.48,Default,,0,0,0,,Our class' blessed pet\Nbunny, Mr. Fluffalupagus.
+Dialogue: 0,0:01:58.92,0:02:02.16,Default,,0,0,0,,After he escaped deep into the\Njungle gym on the upper playground
+Dialogue: 0,0:02:02.40,0:02:04.40,Default,,0,0,0,,our water fountains dried up
+Dialogue: 0,0:02:04.48,0:02:08.96,Default,,0,0,0,,our crayons broke,\Nand our milk turned sour.
+Dialogue: 0,0:02:09.64,0:02:12.76,Default,,0,0,0,,You see, when they stole\NMr. Fluffalupagus,
+Dialogue: 0,0:02:13.00,0:02:15.24,Default,,0,0,0,,they stole the heart\Nof the first grade.
+Dialogue: 0,0:02:15.36,0:02:17.40,Default,,0,0,0,,But now that you have come,
+Dialogue: 0,0:02:17.52,0:02:19.00,Default,,0,0,0,,we are assured that you will bring
+Dialogue: 0,0:02:19.12,0:02:23.48,Default,,0,0,0,,Mr. Fluffalupagus back and the\Ngreat time of recess shall begin.
+Dialogue: 0,0:02:23.96,0:02:25.44,Default,,0,0,0,,So happy!
+Dialogue: 0,0:02:25.72,0:02:28.28,Default,,0,0,0,,Hey, we're the "Kids Next Door."
+Dialogue: 0,0:02:28.40,0:02:30.36,Default,,0,0,0,,Of course we'll help\Nyou get your bunny back...
+Dialogue: 0,0:02:30.48,0:02:31.76,Default,,0,0,0,,Right after we get some lunch!
+Dialogue: 0,0:02:32.04,0:02:33.88,Default,,0,0,0,,We'll help now!
+Dialogue: 0,0:02:34.00,0:02:36.28,Default,,0,0,0,,But first you got to\Ntell us who did this.
+Dialogue: 0,0:02:36.64,0:02:38.28,Default,,0,0,0,,He did not give his name.
+Dialogue: 0,0:02:38.60,0:02:42.36,Default,,0,0,0,,He only laughed as he said,\Nthat this would serve as payment!
+Dialogue: 0,0:02:44.92,0:02:46.08,Default,,0,0,0,,Mr. Heinrich!
+Dialogue: 0,0:02:46.16,0:02:48.52,Default,,0,0,0,,Mr. Heinrich Von Marzipan, sir,
+Dialogue: 0,0:02:48.60,0:02:51.96,Default,,0,0,0,,the temple is just\Nahead, just like I said, sir!
+Dialogue: 0,0:02:52.04,0:02:55.52,Default,,0,0,0,,So now you won't take\Nhopsy-mopsy away, right?
+Dialogue: 0,0:02:55.60,0:02:58.48,Default,,0,0,0,,I would never do that, my Jessica.
+Dialogue: 0,0:02:58.68,0:03:00.12,Default,,0,0,0,,Onward!
+Dialogue: 0,0:03:00.20,0:03:02.24,Default,,0,0,0,,Schnell! Schnell!
+Dialogue: 0,0:03:03.20,0:03:04.96,Default,,0,0,0,,Look, all I'm saying is that
+Dialogue: 0,0:03:05.04,0:03:06.88,Default,,0,0,0,,before anyone goes chasing down
+Dialogue: 0,0:03:06.96,0:03:09.76,Default,,0,0,0,,some bad guy in a jungle\Ngym, they get some lunch.
+Dialogue: 0,0:03:10.00,0:03:11.60,Default,,0,0,0,,At the very least, they have some
+Dialogue: 0,0:03:11.68,0:03:13.52,Default,,0,0,0,,french fries to\Nkeep their energy up.
+Dialogue: 0,0:03:13.60,0:03:17.40,Default,,0,0,0,,Numbuh 2, if we don't get\Nthat rabbit back, those first
+Dialogue: 0,0:03:17.48,0:03:19.92,Default,,0,0,0,,graders won't survive until\Ntheir parents pick them up.
+Dialogue: 0,0:03:20.20,0:03:21.76,Default,,0,0,0,,Now are you ready?
+Dialogue: 0,0:03:22.44,0:03:23.56,Default,,0,0,0,,Ready for lunch.
+Dialogue: 0,0:03:24.80,0:03:25.64,Default,,0,0,0,,I'm joking!
+Dialogue: 0,0:03:25.72,0:03:27.08,Default,,0,0,0,,I'm joking!
+Dialogue: 0,0:03:27.16,0:03:28.16,Default,,0,0,0,,Sheesh!
+Dialogue: 0,0:03:28.48,0:03:31.20,Default,,0,0,0,,So how far does\Nthis jungle gym goes?
+Dialogue: 0,0:03:31.28,0:03:32.64,Default,,0,0,0,,Nobody knows!
+Dialogue: 0,0:03:33.08,0:03:34.96,Default,,0,0,0,,Nobody knows!
+Dialogue: 0,0:03:35.04,0:03:36.60,Default,,0,0,0,,Nobody knows!
+Dialogue: 0,0:03:36.88,0:03:38.60,Default,,0,0,0,,Nobody knows!
+Dialogue: 0,0:04:00.76,0:04:01.68,Default,,0,0,0,,Did you hear that?
+Dialogue: 0,0:04:03.08,0:04:06.56,Default,,0,0,0,,Whatever they're up to,\Nit's already started.
+Dialogue: 0,0:04:07.84,0:04:09.24,Default,,0,0,0,,No!
+Dialogue: 0,0:04:11.20,0:04:15.04,Default,,0,0,0,,You said you wouldn't\Ntake my hopsy-mopsy!
+Dialogue: 0,0:04:15.12,0:04:16.84,Default,,0,0,0,,Ah, creep show.
+Dialogue: 0,0:04:16.92,0:04:21.76,Default,,0,0,0,,I say so many things I do not mean,\Nlike "Oh! No more gumdrops for me".
+Dialogue: 0,0:04:21.84,0:04:25.28,Default,,0,0,0,,Or "who would like\Nsome of my lollipops?"
+Dialogue: 0,0:04:25.36,0:04:27.08,Default,,0,0,0,,Start on the test!
+Dialogue: 0,0:04:42.12,0:04:43.40,Default,,0,0,0,,No!
+Dialogue: 0,0:04:44.28,0:04:47.04,Default,,0,0,0,,Behold, Jessica, as your
+Dialogue: 0,0:04:47.12,0:04:52.88,Default,,0,0,0,,rabbit toy is made sweet by\Nthe world's most fantastic
+Dialogue: 0,0:04:52.96,0:04:54.72,Default,,0,0,0,,chocolate!
+Dialogue: 0,0:04:57.24,0:05:00.32,Default,,0,0,0,,No!
+Dialogue: 0,0:05:17.08,0:05:20.16,Default,,0,0,0,,Ooh, delicious!
+Dialogue: 0,0:05:21.92,0:05:25.24,Default,,0,0,0,,But, imagine what\Nit would taste like
+Dialogue: 0,0:05:25.52,0:05:31.16,Default,,0,0,0,,if we were to make a chocolate\Nbunny with a real bunny?
+Dialogue: 0,0:05:36.08,0:05:38.92,Default,,0,0,0,,Dipping bunnies into\Na chocolate volcano?
+Dialogue: 0,0:05:39.28,0:05:41.72,Default,,0,0,0,,Heiny's gone Coca-crazy!
+Dialogue: 0,0:05:41.88,0:05:43.44,Default,,0,0,0,,We're gonna need a plan.
+Dialogue: 0,0:05:43.52,0:05:44.96,Default,,0,0,0,,I got a plan!
+Dialogue: 0,0:05:45.20,0:05:46.24,Default,,0,0,0,,Good idea.
+Dialogue: 0,0:05:46.32,0:05:49.52,Default,,0,0,0,,You'll go down and distract\NHeinrich, and I'll grab the rabbit.
+Dialogue: 0,0:05:50.32,0:05:51.16,Default,,0,0,0,,Distract?
+Dialogue: 0,0:05:51.44,0:05:53.72,Default,,0,0,0,,I'm going after some\Nof that chocolate.
+Dialogue: 0,0:05:55.40,0:06:00.68,Default,,0,0,0,,I am so sorry, Herrfluffalupagus,\Nbut I'm afraid it is time for me
+Dialogue: 0,0:06:00.76,0:06:06.56,Default,,0,0,0,,to taste the 100% natural\Nchocolate bunny, yah?
+Dialogue: 0,0:06:06.72,0:06:09.16,Default,,0,0,0,,Enjoy your dip!
+Dialogue: 0,0:06:10.76,0:06:13.00,Default,,0,0,0,,Whoo-hoo-hoo!
+Dialogue: 0,0:06:13.16,0:06:16.24,Default,,0,0,0,,Oh, I crackin' "mine self" up.
+Dialogue: 0,0:06:31.32,0:06:32.88,Default,,0,0,0,,Intruder!
+Dialogue: 0,0:06:32.96,0:06:33.92,Default,,0,0,0,,Get him see here!
+Dialogue: 0,0:06:40.00,0:06:42.72,Default,,0,0,0,,You'll have to do better than that!
+Dialogue: 0,0:06:47.88,0:06:48.96,Default,,0,0,0,,That's better.
+Dialogue: 0,0:07:13.04,0:07:13.92,Default,,0,0,0,,Licorice!
+Dialogue: 0,0:07:14.28,0:07:17.16,Default,,0,0,0,,Turn the wheel the other way!
+Dialogue: 0,0:07:17.96,0:07:18.64,Default,,0,0,0,,Wha-oh!
+Dialogue: 0,0:07:18.72,0:07:20.76,Default,,0,0,0,,Abigail Lincoln.
+Dialogue: 0,0:07:20.92,0:07:22.72,Default,,0,0,0,,I might have known!
+Dialogue: 0,0:07:22.84,0:07:24.72,Default,,0,0,0,,Hey, that's mine!
+Dialogue: 0,0:07:28.32,0:07:29.64,Default,,0,0,0,,Don't worry, bunny.
+Dialogue: 0,0:07:29.72,0:07:32.72,Default,,0,0,0,,The "Kids Next Door"\Nwill take care of... aah!
+Dialogue: 0,0:07:37.20,0:07:38.28,Default,,0,0,0,,Whaa!
+Dialogue: 0,0:07:47.24,0:07:49.12,Default,,0,0,0,,Numbuh 5's gonna\Nneed some help here.
+Dialogue: 0,0:07:49.20,0:07:50.04,Default,,0,0,0,,I'll help.
+Dialogue: 0,0:07:50.28,0:07:52.76,Default,,0,0,0,,This whole thing's my fault anyway.
+Dialogue: 0,0:07:52.88,0:07:53.84,Default,,0,0,0,,Listen, kid.
+Dialogue: 0,0:07:53.92,0:07:55.08,Default,,0,0,0,,You got to get out of here.
+Dialogue: 0,0:07:57.40,0:07:58.92,Default,,0,0,0,,Okay, you can help.
+Dialogue: 0,0:07:59.08,0:08:02.12,Default,,0,0,0,,Imbeciles! You are all fired!
+Dialogue: 0,0:08:04.16,0:08:05.96,Default,,0,0,0,,Take that!
+Dialogue: 0,0:08:10.56,0:08:13.88,Default,,0,0,0,,Okay, I'm not hungry any more.
+Dialogue: 0,0:08:21.00,0:08:22.96,Default,,0,0,0,,Now where did she... aaahhhh!
+Dialogue: 0,0:08:26.04,0:08:28.84,Default,,0,0,0,,When Numbuh 5 gets here,\Neverything's gonna be okay!
+Dialogue: 0,0:08:36.52,0:08:39.16,Default,,0,0,0,,You know, all of my life
+Dialogue: 0,0:08:39.24,0:08:41.08,Default,,0,0,0,,it has been my dream to make
+Dialogue: 0,0:08:41.16,0:08:44.32,Default,,0,0,0,,the chocolate bunnies\Nout of the real bunnies.
+Dialogue: 0,0:08:44.68,0:08:46.80,Default,,0,0,0,,But never once did I think to
+Dialogue: 0,0:08:46.88,0:08:50.32,Default,,0,0,0,,make the chocolate\N"Kids Next Door" operatives.
+Dialogue: 0,0:08:51.80,0:08:54.76,Default,,0,0,0,,I wonder how you will taste.
+Dialogue: 0,0:08:55.00,0:08:58.04,Default,,0,0,0,,Auf Wiedersehen\Nkids next... whoa-whoa!
+Dialogue: 0,0:09:03.44,0:09:04.96,Default,,0,0,0,,No!
+Dialogue: 0,0:09:06.28,0:09:07.76,Default,,0,0,0,,Heinrich!
+Dialogue: 0,0:09:10.16,0:09:11.12,Default,,0,0,0,,Heinrich.
+Dialogue: 0,0:09:11.28,0:09:14.48,Default,,0,0,0,,Serves you right for what\Nyou did to hopsy-mopsy!
+Dialogue: 0,0:09:34.36,0:09:36.36,Default,,0,0,0,,Hurry, guys!
+Dialogue: 0,0:09:36.44,0:09:38.64,Default,,0,0,0,,We got to get out of here!
+Dialogue: 0,0:09:48.44,0:09:50.96,Default,,0,0,0,,Well, at least I didn't lose you.
+Dialogue: 0,0:09:51.08,0:09:52.40,Default,,0,0,0,,You did fine, kid.
+Dialogue: 0,0:09:54.72,0:09:56.32,Default,,0,0,0,,Just fine.
+Dialogue: 0,0:10:01.80,0:10:03.20,Default,,0,0,0,,Yay!
+Dialogue: 0,0:10:04.48,0:10:06.40,Default,,0,0,0,,We knew you were coming back
+Dialogue: 0,0:10:06.48,0:10:08.96,Default,,0,0,0,,when our water fountains\Nbegan to flow again!
+Dialogue: 0,0:10:09.28,0:10:10.80,Default,,0,0,0,,I'm sorry, Sidney.
+Dialogue: 0,0:10:11.04,0:10:13.64,Default,,0,0,0,,I shouldn't have helped\NHeinrich in the first place.
+Dialogue: 0,0:10:25.04,0:10:26.08,Default,,0,0,0,,Whoa!
+Dialogue: 0,0:10:26.72,0:10:30.20,Default,,0,0,0,,Now do you see the power\Nof Mr. Fluffalupagus?
+Dialogue: 0,0:10:30.56,0:10:33.44,Default,,0,0,0,,Yeah, I get it, but, man,
+Dialogue: 0,0:10:33.52,0:10:37.08,Default,,0,0,0,,I'm so hungry,\Nit's not even "bunny"!
+Dialogue: 0,0:10:39.28,0:10:40.24,Default,,0,0,0,,You did not just say that.
+Dialogue: 0,0:10:40.32,0:10:42.44,Default,,0,0,0,,That is the lamest line Numbuh 5\Nhas heard out of you yet.
+Dialogue: 0,0:10:42.52,0:10:44.40,Default,,0,0,0,,I'm gonna beat those\Ndumb jokes out of you!
+Dialogue: 0,0:11:10.56,0:11:12.04,Default,,0,0,0,,Excellent work, people.
+Dialogue: 0,0:11:12.32,0:11:15.64,Default,,0,0,0,,Thanks to these blueprints\Nstolen by Mr. Wink and Mr. Fibb,
+Dialogue: 0,0:11:15.80,0:11:17.52,Default,,0,0,0,,and my brilliant planning,
+Dialogue: 0,0:11:17.60,0:11:20.64,Default,,0,0,0,,the "Kids Next Door" tree\Nhouse will soon be ours.
+Dialogue: 0,0:11:20.72,0:11:24.20,Default,,0,0,0,,Imagine their surprise\Nwhen they discover
+Dialogue: 0,0:11:24.28,0:11:27.80,Default,,0,0,0,,we control all of\Ntheir 2x4 technology.
+Dialogue: 0,0:11:28.20,0:11:32.76,Default,,0,0,0,,I can't wait to install dental\Nequipment in every room.
+Dialogue: 0,0:11:33.24,0:11:34.96,Default,,0,0,0,,A most excellent endeavor.
+Dialogue: 0,0:11:35.04,0:11:36.68,Default,,0,0,0,,Wouldn't you agree, Mr. Fibb?
+Dialogue: 0,0:11:36.80,0:11:39.08,Default,,0,0,0,,Most certainly, Mr. Wink.
+Dialogue: 0,0:11:39.16,0:11:43.12,Default,,0,0,0,,Here's to polishing off\Nthose brats once and for all!
+Dialogue: 0,0:11:43.20,0:11:46.88,Default,,0,0,0,,Polishing and checking\Nfor receding gum lines!
+Dialogue: 0,0:11:51.12,0:11:52.48,Default,,0,0,0,,Quick, everybody! Hide.
+Dialogue: 0,0:12:15.96,0:12:17.36,Default,,0,0,0,,Is he gone?
+Dialogue: 0,0:12:17.76,0:12:19.24,Default,,0,0,0,,I'll check!
+Dialogue: 0,0:12:21.12,0:12:22.44,Default,,0,0,0,,Hey, guys!
+Dialogue: 0,0:12:22.60,0:12:25.08,Default,,0,0,0,,Aw, geez, it's the toilenator.
+Dialogue: 0,0:12:25.16,0:12:26.48,Default,,0,0,0,,Can I come in?
+Dialogue: 0,0:12:27.36,0:12:28.24,Default,,0,0,0,,Can I, huh?
+Dialogue: 0,0:12:28.36,0:12:29.44,Default,,0,0,0,,Can I, huh?
+Dialogue: 0,0:12:29.52,0:12:30.84,Default,,0,0,0,,Sure, sure.
+Dialogue: 0,0:12:30.92,0:12:31.96,Default,,0,0,0,,Yay!
+Dialogue: 0,0:12:32.24,0:12:34.12,Default,,0,0,0,,Oh sorry I'm late, but my e-mail
+Dialogue: 0,0:12:34.20,0:12:36.92,Default,,0,0,0,,said the meeting was at\Nthe Antarctic Iceberg Inn.
+Dialogue: 0,0:12:37.00,0:12:38.96,Default,,0,0,0,,It's a good thing\NI called to confirm,
+Dialogue: 0,0:12:39.04,0:12:42.08,Default,,0,0,0,,because they didn't know anything\Nabout a supervillains' meeting.
+Dialogue: 0,0:12:42.16,0:12:44.88,Default,,0,0,0,,I would have been stuck\Non some inaccessible island
+Dialogue: 0,0:12:44.96,0:12:46.40,Default,,0,0,0,,in the middle of the ocean.
+Dialogue: 0,0:12:46.48,0:12:48.56,Default,,0,0,0,,Pretty funny, huh, Knightbrace?
+Dialogue: 0,0:12:50.00,0:12:52.84,Default,,0,0,0,,Yeah, funny like tooth decay.
+Dialogue: 0,0:12:53.04,0:12:57.32,Default,,0,0,0,,So, what's the plan to finish off\Nthose "Kids Next Door" this time?
+Dialogue: 0,0:12:57.40,0:12:58.12,Default,,0,0,0,,Can I help?
+Dialogue: 0,0:12:58.20,0:12:59.88,Default,,0,0,0,,Absolutely not!
+Dialogue: 0,0:13:01.24,0:13:02.80,Default,,0,0,0,,Why not?
+Dialogue: 0,0:13:03.12,0:13:05.88,Default,,0,0,0,,Because you always ruin our plans.
+Dialogue: 0,0:13:05.96,0:13:08.00,Default,,0,0,0,,Invariably, Mr. Wink.
+Dialogue: 0,0:13:08.36,0:13:11.72,Default,,0,0,0,,- But... but... but...\N- But, nothing!
+Dialogue: 0,0:13:11.84,0:13:15.28,Default,,0,0,0,,The "Kids Next Door" fool\Nyou every time you face them!
+Dialogue: 0,0:13:15.40,0:13:16.08,Default,,0,0,0,,Do not!
+Dialogue: 0,0:13:16.16,0:13:16.88,Default,,0,0,0,,Do, too!
+Dialogue: 0,0:13:16.96,0:13:18.24,Default,,0,0,0,,Well, what about the time you
+Dialogue: 0,0:13:18.32,0:13:21.72,Default,,0,0,0,,let Numbuh 1 into our secret\Nlair, when his only disguise
+Dialogue: 0,0:13:21.80,0:13:24.52,Default,,0,0,0,,was a t-shirt with "I'm not\NNumbuh 1" written on it?
+Dialogue: 0,0:13:24.60,0:13:28.84,Default,,0,0,0,,Well, I never expected an\Narticle of clothing to lie.
+Dialogue: 0,0:13:30.52,0:13:31.80,Default,,0,0,0,,Face it, Loo.
+Dialogue: 0,0:13:31.88,0:13:33.24,Default,,0,0,0,,You're too gullible.
+Dialogue: 0,0:13:33.52,0:13:36.92,Default,,0,0,0,,Yeah. Our brilliant plan\Ndoesn't include a soggy villain
+Dialogue: 0,0:13:37.00,0:13:40.04,Default,,0,0,0,,who will get outsmarted\Nby the "Kids Next Door."
+Dialogue: 0,0:13:44.44,0:13:46.24,Default,,0,0,0,,Oh, no, come on.
+Dialogue: 0,0:13:46.32,0:13:47.44,Default,,0,0,0,,Don't, don't.
+Dialogue: 0,0:13:47.52,0:13:49.24,Default,,0,0,0,,Oh, geez.
+Dialogue: 0,0:13:53.36,0:13:56.48,Default,,0,0,0,,Okay, okay, calm down, will you?
+Dialogue: 0,0:13:56.64,0:13:58.32,Default,,0,0,0,,You're ruining my carpet.
+Dialogue: 0,0:13:58.80,0:14:03.32,Default,,0,0,0,,You can help by, um, going to\Nget us some coffee or something.
+Dialogue: 0,0:14:03.64,0:14:05.40,Default,,0,0,0,,Oh, heavens no!
+Dialogue: 0,0:14:05.52,0:14:10.20,Default,,0,0,0,,Do you know what caffeine\Ndoes to your... regularity?
+Dialogue: 0,0:14:10.44,0:14:11.88,Default,,0,0,0,,Okay, okay!
+Dialogue: 0,0:14:11.96,0:14:13.40,Default,,0,0,0,,Then get us some decaf.
+Dialogue: 0,0:14:13.64,0:14:15.68,Default,,0,0,0,,Just go already!
+Dialogue: 0,0:14:15.88,0:14:17.24,Default,,0,0,0,,Yay!
+Dialogue: 0,0:14:17.52,0:14:19.92,Default,,0,0,0,,I will not fail you!
+Dialogue: 0,0:14:26.68,0:14:28.08,Default,,0,0,0,,Toilenator... away!
+Dialogue: 0,0:14:32.36,0:14:33.96,Default,,0,0,0,,Well, finally, he's gone.
+Dialogue: 0,0:14:34.04,0:14:36.32,Default,,0,0,0,,So let's get going\Nbefore he gets back.
+Dialogue: 0,0:14:49.60,0:14:52.64,Default,,0,0,0,,Give me four decaf lentil 1%
+Dialogue: 0,0:14:52.72,0:14:56.16,Default,,0,0,0,,mocha coffeecinos\Nand a milk, please.
+Dialogue: 0,0:14:56.28,0:14:59.48,Default,,0,0,0,,Stuck picking up coffee\Nfor real villains, huh?
+Dialogue: 0,0:14:59.56,0:15:01.40,Default,,0,0,0,,You betcha!
+Dialogue: 0,0:15:02.56,0:15:06.52,Default,,0,0,0,,No, I'm a big-time villain, mister.
+Dialogue: 0,0:15:06.60,0:15:08.84,Default,,0,0,0,,Yeah, yeah, sure you are.
+Dialogue: 0,0:15:09.96,0:15:11.40,Default,,0,0,0,,Ooh!
+Dialogue: 0,0:15:11.48,0:15:12.64,Default,,0,0,0,,I'll show you!
+Dialogue: 0,0:15:12.72,0:15:15.16,Default,,0,0,0,,I won't just deliver the coffee.
+Dialogue: 0,0:15:15.24,0:15:18.16,Default,,0,0,0,,I'll also, um... I'll...
+Dialogue: 0,0:15:18.96,0:15:24.96,Default,,0,0,0,,I'll also destroy the\N"Kids Next Door" single-handedly!
+Dialogue: 0,0:15:25.52,0:15:27.72,Default,,0,0,0,,And then Mr. Boss and the others
+Dialogue: 0,0:15:27.80,0:15:32.44,Default,,0,0,0,,will love me and invite me to go\Nbowling with them on Tuesdays!
+Dialogue: 0,0:15:32.56,0:15:34.44,Default,,0,0,0,,Do you hear me?!
+Dialogue: 0,0:15:34.52,0:15:38.96,Default,,0,0,0,,Bo-o-o-wling!
+Dialogue: 0,0:15:42.80,0:15:44.52,Default,,0,0,0,,Yeah, good for you, big guy.
+Dialogue: 0,0:15:44.68,0:15:46.92,Default,,0,0,0,,That will be\N543 dollars and 26 cents.
+Dialogue: 0,0:15:54.28,0:15:55.84,Default,,0,0,0,,The coast is clear.
+Dialogue: 0,0:15:55.92,0:15:57.44,Default,,0,0,0,,Knightbrace, you're on.
+Dialogue: 0,0:17:12.04,0:17:16.48,Default,,0,0,0,,I hereby claim this\Ntree house for adults!
+Dialogue: 0,0:17:16.56,0:17:18.40,Default,,0,0,0,,Yay!
+Dialogue: 0,0:17:34.28,0:17:39.20,Default,,0,0,0,,"Kids Next Door"\Nprepare to be flushed!
+Dialogue: 0,0:17:53.48,0:17:54.92,Default,,0,0,0,,Oh, great.
+Dialogue: 0,0:17:55.40,0:17:57.72,Default,,0,0,0,,Stupid golden toilet!
+Dialogue: 0,0:18:01.84,0:18:03.48,Default,,0,0,0,,Ow! Ow!
+Dialogue: 0,0:18:09.80,0:18:13.28,Default,,0,0,0,,Hey, hey, hey, get out\Nof my room, Knightbrace.
+Dialogue: 0,0:18:13.52,0:18:14.44,Default,,0,0,0,,Not fair.
+Dialogue: 0,0:18:14.52,0:18:16.36,Default,,0,0,0,,I called it!
+Dialogue: 0,0:18:16.56,0:18:18.96,Default,,0,0,0,,I'm the boss, so I\Nget Numbuh 1's room.
+Dialogue: 0,0:18:19.04,0:18:19.88,Default,,0,0,0,,Now beat it.
+Dialogue: 0,0:18:20.16,0:18:22.52,Default,,0,0,0,,Fine!\NI'll take Numbuh 4's room.
+Dialogue: 0,0:18:22.72,0:18:25.96,Default,,0,0,0,,These toys are most\Namusing, Mr. Wink.
+Dialogue: 0,0:18:26.04,0:18:28.32,Default,,0,0,0,,Most amusing indeed, Mr. Fibb.
+Dialogue: 0,0:18:28.52,0:18:31.44,Default,,0,0,0,,Rainbow monkeys, rainbow monkeys
+Dialogue: 0,0:18:38.64,0:18:42.48,Default,,0,0,0,,Foolish ones, you are mine!
+Dialogue: 0,0:18:42.72,0:18:47.88,Default,,0,0,0,,For none can escape the\Nfearsome, horrible wrath of...
+Dialogue: 0,0:18:47.96,0:18:50.52,Default,,0,0,0,,The termi-toilenator!
+Dialogue: 0,0:18:50.60,0:18:53.16,Default,,0,0,0,,Or maybe the Toila-Terminator.
+Dialogue: 0,0:18:53.28,0:18:55.64,Default,,0,0,0,,Or the Fearsome Flushifier!
+Dialogue: 0,0:18:55.72,0:18:58.56,Default,,0,0,0,,I couldn't really decide\Nwhich one sounded cooler.
+Dialogue: 0,0:18:58.92,0:19:00.36,Default,,0,0,0,,Phew!
+Dialogue: 0,0:19:00.68,0:19:03.12,Default,,0,0,0,,I thought we were in\Ntrouble for a second there.
+Dialogue: 0,0:19:05.64,0:19:10.32,Default,,0,0,0,,Oh, you're in more trouble\Nthan you know, Numbuh 1!
+Dialogue: 0,0:19:10.40,0:19:11.60,Default,,0,0,0,,What are you talking about?
+Dialogue: 0,0:19:11.68,0:19:13.48,Default,,0,0,0,,I'm Mr. Boss.
+Dialogue: 0,0:19:13.56,0:19:15.56,Default,,0,0,0,,Oh, hey there, Mr. Boss.
+Dialogue: 0,0:19:15.68,0:19:19.40,Default,,0,0,0,,What are you guys doing\Nhere... hey, wait a second.
+Dialogue: 0,0:19:20.04,0:19:23.68,Default,,0,0,0,,Very clever, Nigel Uno!
+Dialogue: 0,0:19:24.52,0:19:28.36,Default,,0,0,0,,It's a good thing Mr. Boss\Nwarned me about your clever
+Dialogue: 0,0:19:28.44,0:19:30.24,Default,,0,0,0,,tricks and disguises.
+Dialogue: 0,0:19:30.32,0:19:33.72,Default,,0,0,0,,I'd recognize that\Nbald head anywhere!
+Dialogue: 0,0:19:33.80,0:19:35.04,Default,,0,0,0,,Bald?
+Dialogue: 0,0:19:35.12,0:19:37.56,Default,,0,0,0,,I'm just thinning at\Nthe top a bit, real...
+Dialogue: 0,0:19:39.84,0:19:42.96,Default,,0,0,0,,I think we've seen\Nquite enough, Mr. Wink.
+Dialogue: 0,0:19:43.20,0:19:44.80,Default,,0,0,0,,Indeed, Mr. Fibb.
+Dialogue: 0,0:19:49.08,0:19:52.52,Default,,0,0,0,,Nice costumes, Numbuh's 3 and 5.
+Dialogue: 0,0:19:52.60,0:19:55.28,Default,,0,0,0,,They really... take the cake!
+Dialogue: 0,0:19:55.80,0:19:57.08,Default,,0,0,0,,Whoo!
+Dialogue: 0,0:19:57.28,0:19:59.28,Default,,0,0,0,,Whoa!
+Dialogue: 0,0:20:02.20,0:20:06.56,Default,,0,0,0,,Numbuh 2, the portly\Nmember of the team.
+Dialogue: 0,0:20:06.76,0:20:08.32,Default,,0,0,0,,Portly!
+Dialogue: 0,0:20:10.04,0:20:11.36,Default,,0,0,0,,Rraaaa!
+Dialogue: 0,0:20:11.48,0:20:13.64,Default,,0,0,0,,Ow! Ow! Ow!
+Dialogue: 0,0:20:14.24,0:20:17.20,Default,,0,0,0,,Hey, what's with all\Nthe racket out here?!
+Dialogue: 0,0:20:17.28,0:20:22.88,Default,,0,0,0,,Numbuh 4, my greatest nemesis!
+Dialogue: 0,0:20:23.24,0:20:25.00,Default,,0,0,0,,Yaaahhh!
+Dialogue: 0,0:20:26.48,0:20:28.48,Default,,0,0,0,,Ay-yaaah!
+Dialogue: 0,0:20:34.76,0:20:37.80,Default,,0,0,0,,You're in my bowl now, jerk!
+Dialogue: 0,0:20:38.32,0:20:42.40,Default,,0,0,0,,So consider\Nyourself... fl-u-u-ushed!
+Dialogue: 0,0:20:45.48,0:20:46.64,Default,,0,0,0,,No, wait!
+Dialogue: 0,0:20:49.00,0:20:51.72,Default,,0,0,0,,Somebody help me!\NJust get your hands off.
+Dialogue: 0,0:20:53.08,0:20:55.52,Default,,0,0,0,,I... I... did it!
+Dialogue: 0,0:20:55.64,0:20:59.20,Default,,0,0,0,,I defeated the "Kids Next Door!"
+Dialogue: 0,0:20:59.48,0:21:03.44,Default,,0,0,0,,And to think I did\Nit all before 3 o'clock?
+Dialogue: 0,0:21:03.80,0:21:07.48,Default,,0,0,0,,Hey, shouldn't you\Nkids be in school?
+Dialogue: 0,0:21:10.24,0:21:12.00,Default,,0,0,0,,We just got out of class.
+Dialogue: 0,0:21:12.12,0:21:15.72,Default,,0,0,0,,And you're just in time\Nfor an after-school special
+Dialogue: 0,0:21:15.80,0:21:18.52,Default,,0,0,0,,butt-kicking, toilet face!
+Dialogue: 0,0:21:18.60,0:21:19.60,Default,,0,0,0,,Wha...?
+Dialogue: 0,0:21:20.00,0:21:25.16,Default,,0,0,0,,Oh, this... this is horrible!
+Dialogue: 0,0:21:25.64,0:21:28.68,Default,,0,0,0,,I forgot to bring the coffee!
+Dialogue: 0,0:21:28.84,0:21:31.12,Default,,0,0,0,,Oh, no!
+Dialogue: 0,0:21:32.84,0:21:34.20,Default,,0,0,0,,Get him!
